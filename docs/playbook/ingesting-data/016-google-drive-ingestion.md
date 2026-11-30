@@ -11,11 +11,12 @@ and save. The account needs permission to download the file.
 
 | Department              | DAP automation account                                  | Department folder      | Configuration in`dap-airflow`                                                                                                                            |
 | ----------------------- | ------------------------------------------------------- | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Parking                 | DAP.Parking.AutomationAccount@hackney.gov.uk            | `parking`            | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/parking/google-drive/project.yaml)                     |
-| Housing                 | DAP.Housing.AutomationAccount@hackney.gov.uk            | `housing`            | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/housing/google-drive/project.yaml)                     |
-| Child & Family Services | DAP.Children-Families.AutomationAccount@hackney.gov.uk  | `child-fam-services` | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/child-fam-services/google-drive/project.yaml) |
-| Children & Education    | DAP.Children-Education.AutomationAccount@hackney.gov.uk | `children-and-edu`   | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/children-and-edu/google-drive/project.yaml)   |
-| Environmental Health    | DAP.Env-Health.AutomationAccount@hackney.gov.uk         | `env-health`         | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/env-health/google-drive/project.yaml)         |
+| Parking                 | dap.parking.automationaccount@hackney.gov.uk            | `parking`            | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/parking/google-drive/project.yaml)                     |
+| Housing                 | dap.housing.automationaccount@hackney.gov.uk            | `housing`            | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/housing/google-drive/project.yaml)                     |
+| Child & Family Services | dap.children-families.automationaccount@hackney.gov.uk  | `child-fam-services` | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/child-fam-services/google-drive/project.yaml) |
+| Children & Education    | dap.children-education.automationaccount@hackney.gov.uk | `children-and-edu`   | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/children-and-edu/google-drive/project.yaml)   |
+| Environmental Health    | dap.env-health.automationaccount@hackney.gov.uk         | `env-health`         | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/env-health/google-drive/project.yaml)         |
+| Data & Insight           | dap.data-insight.automationaccount@hackney.gov.uk       | `data-and-insight`   | [Create YAML](https://github.com/LBHackney-IT/dap-airflow/new/main/airflow/dags/team_projects) |
 
 
 ## 2. Configure the import
