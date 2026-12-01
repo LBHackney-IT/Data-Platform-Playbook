@@ -16,7 +16,7 @@ and save. The account needs permission to download the file.
 | Child & Family Services | dap.children-families.automationaccount@hackney.gov.uk  | `child-fam-services` | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/child-fam-services/google-drive/project.yaml) |
 | Children & Education    | dap.children-education.automationaccount@hackney.gov.uk | `children-and-edu`   | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/children-and-edu/google-drive/project.yaml)   |
 | Environmental Health    | dap.env-health.automationaccount@hackney.gov.uk         | `env-health`         | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/env-health/google-drive/project.yaml)         |
-| Data & Insight           | dap.data-insight.automationaccount@hackney.gov.uk       | `data-and-insight`   | [Create YAML](https://github.com/LBHackney-IT/dap-airflow/new/main/airflow/dags/team_projects) |
+| Data & Insight          | dap.data-insight.automationaccount@hackney.gov.uk       | `data-and-insight`   | [Edit YAML](https://github.com/LBHackney-IT/dap-airflow/edit/main/airflow/dags/team_projects/data-and-insight/google-drive/project.yaml)   |
 
 
 ## 2. Configure the import
